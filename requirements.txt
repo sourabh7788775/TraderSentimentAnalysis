@@ -1,0 +1,7 @@
+pyspark
+pandas
+matplotlib
+jupyter
+notebook
+numpy
+seaborn
